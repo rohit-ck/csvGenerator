@@ -1,0 +1,24 @@
+{
+  "name": "csvgenerator",
+  "version": "1.0.0",
+  "main": "csvUtility.ts",
+  "scripts": {
+    "run": "node csvUtility.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "csv-writer": "^1.6.0",
+    "fast-csv": "^5.0.5",
+    "playwright": "^1.58.2",
+    "typescript-lit-html-plugin": "^0.9.0",
+    "typescript-svelte-plugin": "^0.3.50"
+  }
+}
